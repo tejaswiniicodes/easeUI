@@ -1,0 +1,68 @@
+{
+  "name": "easeui",
+  "version": "2.0.0",
+  "description": "A modern React UI component library with GSAP-powered animations, 25+ components, forms system, and beautiful documentation.",
+  "author": "Tejaswini",
+  "license": "MIT",
+  "homepage": "https://easeui.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tejaswiniicodes/EaseUI"
+  },
+  "keywords": [
+    "react",
+    "ui-library",
+    "components",
+    "gsap",
+    "animations",
+    "tailwindcss",
+    "typescript",
+    "forms"
+  ],
+  "main": "dist/easeui.umd.js",
+  "module": "dist/easeui.es.js",
+  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/easeui.es.js",
+      "require": "./dist/easeui.umd.js"
+    },
+    "./style.css": "./dist/index.css"
+  },
+  "scripts": {
+    "dev": "vite --config vite.config.docs.ts",
+    "build": "vite build && tsc -p tsconfig.lib.json",
+    "build:docs": "vite build --config vite.config.docs.ts",
+    "preview": "vite preview --config vite.config.docs.ts"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.3.1"
+  },
+  "devDependencies": {
+    "@radix-ui/react-slot": "^1.2.3",
+    "@tailwindcss/vite": "^4.1.16",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.3",
+    "lucide-react": "^0.544.0",
+    "prism-react-renderer": "^2.4.1",
+    "react-router": "^7.9.5",
+    "tailwindcss": "^4.1.16",
+    "typescript": "~5.8.3",
+    "vite": "^7.1.7"
+  },
+  "allowScripts": {
+    "esbuild@0.25.10": true
+  }
+}
